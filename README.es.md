@@ -8,7 +8,11 @@
 
 El producto es un juego de rol universal. Lo interesante desde aquí es el problema: mantener **cuatro productos derivados de una misma fuente, en dos idiomas, con datos compartidos entre un libro y una aplicación**, sin que se desincronicen. Este repositorio es el pipeline que lo resuelve y las puertas de validación que lo vigilan.
 
-🔗 **[Leerlo publicado](https://epifaneia.dev/nogum/)**: [la idea](https://epifaneia.dev/nogum/idea.html) · [el libro](https://epifaneia.dev/nogum/juego.html) · [la app](https://epifaneia.dev/nogum/app.html)
+🔗 **[Leerlo publicado](https://epifaneia.dev/nogum/)**: [la idea](https://epifaneia.dev/nogum/idea.html) · [el libro](https://epifaneia.dev/nogum/juego.html) · [la app](https://epifaneia.dev/nogum/app.html) · **[descargarlo en itch.io](https://epifaneia.itch.io/nogum)**, gratis, paga lo que quieras
+
+<a href="https://aicreativityawards.com/results/project/AICA-D244BA85"><img src="img-readme/premio-aica-2026-es.png" alt="AI Creativity Awards 2026, premio Oro" width="140" align="right"></a>
+
+🏅 **Oro en los [AI Creativity Awards 2026](https://aicreativityawards.com/results/project/AICA-D244BA85)**, en la categoría Responsible AI Creativity. La mención del jurado señala lo que cuenta este README: las comprobaciones que comparan las tablas de probabilidad del libro con los cálculos del juego.
 
 ![Una página del Juego completo publicado: A.8, las siete tarjetas de tono, con la gráfica de cuánto sale adelante según el bono, generada por curvas.py](img-readme/libro-a8-siete-tarjetas.png)
 
@@ -132,7 +136,7 @@ Sobre esto último: el configurador es determinista **a propósito**. Un árbol 
 
 ## Las imágenes
 
-Las imágenes se hicieron con **Nano Banana**, el modelo de imagen de Google en el ecosistema Gemini. Claude redactó y reescribió buena parte de la prosa, hizo la edición inglesa y escribió la mayor parte del código. El canon del autor manda sobre cada regla, y las propuestas que el autor no ha validado quedan marcadas como tales. Se dice aquí y no se esconde en ninguna parte.
+Las imágenes son de Daniel Martín y Guillermo Hurtado, hechas con **Nano Banana**, el modelo de imagen de Google en el ecosistema Gemini. Claude redactó y reescribió buena parte de la prosa, hizo la edición inglesa y escribió la mayor parte del código. El canon del autor manda sobre cada regla, y las propuestas que el autor no ha validado quedan marcadas como tales. Se dice aquí y no se esconde en ninguna parte.
 
 | Serie | Cuántas | Dónde | Cómo salen |
 |---|---|---|---|
