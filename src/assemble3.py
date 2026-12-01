@@ -127,6 +127,9 @@ COLOFON = {
         '<p><strong>Lo que la licencia no cubre.</strong> El nombre <strong>NOGUM</strong> y sus signos '
         'de identidad. El contenido es libre; el nombre se queda con su autor, para que nadie firme en '
         'su lugar.</p>'
+        '<p><strong>Créditos.</strong> Imágenes: {a} y Guillermo Hurtado, con Nano Banana (Google). '
+        'A Pedro Andino Benjumea, porque sin las charlas interminables este trabajo no habría sido '
+        'posible.</p>'
         '<p class="note">{a} · {c}</p></section>\n'),
  'en': ('<section class="chapter colofon" id="{l}-licencia"><h2>Licence</h2>'
         '<p class="lede">This work is published under <a href="{u}" target="_blank" rel="noopener">'
@@ -141,6 +144,9 @@ COLOFON = {
         '<p><strong>What the licence does not cover.</strong> The name <strong>NOGUM</strong> and its '
         'identifying marks. The content is free; the name stays with its author, so that nobody signs '
         'in his place.</p>'
+        '<p><strong>Credits.</strong> Images: {a} and Guillermo Hurtado, with Nano Banana (Google). '
+        'To Pedro Andino Benjumea, because without the endless talks this work would not have been '
+        'possible.</p>'
         '<p class="note">{a} · {c}</p></section>\n')}
 
 
